@@ -6,10 +6,12 @@
 <p>
   Technology stacks and approach used:
   <ul>
-    <li>ASP.Net</li>
+   
     <li>HTML5</li>  
     <li>CSS3</li>  
-    <li>Google Fonts</li>  
+    <li>Google Fonts</li>
+    <li>ASP.NET</li>
+    <li>.NET Frameworok 4.8</li>
   </ul>
 </p>
 
