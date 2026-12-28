@@ -1,16 +1,23 @@
-## Introduction
-A project that works with different types of Google fonts.
+## About
+<p>A project that works with different types of Google fonts.</p>
 
-## Technical Details
-A portfolio project with an emphasis on Google fonts.
+<p>A portfolio project with an emphasis on Google fonts.</p>
 
-Technology stacks and approach used:
-<ul>
+<p>
+  Technology stacks and approach used:
   <ul>
     <li>ASP.Net</li>
     <li>HTML5</li>  
     <li>CSS3</li>  
     <li>Google Fonts</li>  
   </ul>
-</ul>
+</p>
 
+<p>
+  How to run application:
+  <ol>
+    <li>Microsoft Visual Studio 2022 IDE.</li>
+    <li>Double click "Portfolio4_1.sln" to open project.</li>
+    <li>Select "Start" button.</li>
+  </ol>
+</p>
