@@ -6,7 +6,6 @@
 <p>
   Technology stacks and approach used:
   <ul>
-   
     <li>HTML5</li>  
     <li>CSS3</li>  
     <li>Google Fonts</li>
