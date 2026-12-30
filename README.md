@@ -10,7 +10,7 @@
     <li>CSS3</li>  
     <li>Google Fonts</li>
     <li>ASP.NET</li>
-    <li>.NET Frameworok 4.8</li>
+    <li>.NET Framework 4.8</li>
   </ul>
 </p>
 
